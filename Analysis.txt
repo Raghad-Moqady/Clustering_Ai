@@ -1,0 +1,4 @@
+The best value of k was chosen based on the highest Silhouette Score.(k=6)
+A higher Silhouette Score means that the data points inside each cluster are 
+close to each other while the clusters themselves are well separated from other clusters. 
+Therefore, the value of k with the highest score represents the best clustering structure for the dataset.
